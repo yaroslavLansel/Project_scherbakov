@@ -14,5 +14,5 @@ if N <= 0:
 else:
     total = 0
     for k in range(N, 2 * N + 1):   # k = N, N+1, ..., 2N
-        total += k * k               # прибавляем квадрат k
+        total += k * k    # прибавляем квадрат k
     print(total)
